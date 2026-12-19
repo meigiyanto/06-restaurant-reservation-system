@@ -1,0 +1,16 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+@theme {
+    --font-sans: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+@layer base {
+    input, select, textarea {
+        border: 1px solid var(--color-stone-300);
+        background-color: white;
+    }
+    input[type="checkbox"] { border-radius: 0.25rem; }
+}
