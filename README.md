@@ -10,6 +10,23 @@ before inserting, backed by automated feature tests.
 
 The UI language is Indonesian; this README is in English.
 
+## Screenshots
+
+![Availability search showing five free tables for four guests at 18:00](docs/screenshots/availability.svg)
+
+*Availability search — only active tables that fit the party and are free for
+the whole 2-hour window are offered.*
+
+![Admin dashboard with today's reservations, pending count, occupancy, and upcoming bookings](docs/screenshots/admin-dashboard.svg)
+
+*Admin dashboard — today's operations at a glance, including occupancy and
+the waitlist.*
+
+![Admin reservation list with date, status, and search filters plus status controls](docs/screenshots/admin-reservations.svg)
+
+*Reservation management — filter by date/status/search and move bookings
+through their lifecycle (only valid transitions are offered).*
+
 ## Features
 
 - **Public booking flow** — landing page, availability search (date + seating
